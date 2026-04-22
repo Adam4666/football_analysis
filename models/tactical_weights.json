@@ -1,0 +1,34 @@
+{
+  "global": {
+    "pass_success_rate": 0.566394423844873,
+    "total_xg": 0.36619237164738333,
+    "duel_success_rate": -0.25128667111081554,
+    "total_xa": -0.26572319546453976,
+    "defensive_actions": -0.2663646195237572,
+    "total_xt": -0.28067559005436793
+  },
+  "aggressive": {
+    "total_xt": -0.49743761859599406,
+    "total_xa": -0.6397497377311875,
+    "total_xg": -1.0012790251644812,
+    "pass_success_rate": -0.4377810189203734,
+    "defensive_actions": 0.027708673906629174,
+    "duel_success_rate": -0.700662224964229
+  },
+  "balanced": {
+    "total_xt": 0.06850168442812099,
+    "total_xa": -0.11636173995438248,
+    "total_xg": 1.0519722352404928,
+    "pass_success_rate": 0.6067841946793925,
+    "defensive_actions": -0.48681696390982154,
+    "duel_success_rate": 0.7026526021214909
+  },
+  "counter": {
+    "total_xt": -0.26638190432478553,
+    "total_xa": 0.08903720021767557,
+    "total_xg": 0.17136050540627248,
+    "pass_success_rate": 0.34721541515858895,
+    "defensive_actions": -0.322584198398993,
+    "duel_success_rate": -1.057524455284221
+  }
+}
