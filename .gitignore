@@ -18,3 +18,4 @@ data/outputs/*
 models/*.npy
 models/*.pkl
 models/*.csv
+reports/figures/*.png
