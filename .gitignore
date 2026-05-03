@@ -15,3 +15,6 @@ data/outputs/*
 !data/outputs/.gitkeep
 .ipynb_checkpoints/
 *.pyc
+models/*.npy
+models/*.pkl
+models/*.csv
